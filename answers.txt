@@ -11,6 +11,8 @@ Q4:i used kill -STOP to pause the process and kill -CONT to continue it
 
 Q5;i created file.c and file2.c and compiled them together and i changed the
 message in file then i ran the program to see the new output
+file.c:Defines the function that prints the message
+file2.c:Contains main() and calls the function
 
 Q6; i craeted a simple program that prints a message and ldd to see the
 library needed for the program
