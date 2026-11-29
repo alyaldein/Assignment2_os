@@ -2,12 +2,12 @@ assignment_2
 q1:i used fork() to create a child process and getpid to print the id of 
 parent and child process
 
-Q2:used sleep 300 to start a process in the background and jobs to check if
+Q2:used sleep 300 & to start a process in the background and jobs to check if
 it was still running
 
 Q3: used ps aux to find the process id then entered kill to end the process 
 
-Q4:i used  STOP to pause the process and CONT to continue it
+Q4:i used kill STOP to pause the process and kill CONT to continue it
 
 Q5;i created file.c and file2.c and compiled them together and i changed the
 message in one filethen i ran the program to see the new output
@@ -15,6 +15,7 @@ message in one filethen i ran the program to see the new output
 Q6; i craeted a simple program that prints a message and ldd to see the
 library needed for the program
 
-linker:the loaeder loads the program into the memory and prepare it to run
+linker:The linker combines compiled files to create one executable program.
+Loader: The loader loads the program into memory and prepares it to run.
 make file:compile  all 3 programs using 1 command instead of compiling 
 each one
