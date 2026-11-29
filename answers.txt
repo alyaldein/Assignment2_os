@@ -2,6 +2,7 @@ assignment_2
 q1:i used fork() to create a child process and getpid to print the id of 
 parent and child process
 
+
 Q2:used sleep 300 & to start a process in the background and jobs to check if
 it was still running
 
@@ -16,6 +17,9 @@ file2.c:Contains main() and calls the function
 
 Q6; i craeted a simple program that prints a message and ldd to see the
 library needed for the program
+
+process_creation.c;Process creation using fork()
+simple_program.c;Prints a message and demonstrates executable loading
 
 linker: combines compiled files to create one executable program.
 Loader: loads the program into memory and prepares it to run.
