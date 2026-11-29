@@ -8,7 +8,7 @@ requirments:
 installation: sudo apt install gcc make 
  usage:type make to compile all the programs to run use ./process_creation
 ./output_program
-./simple program
+./simple_program
 files:
 process creation
 file
