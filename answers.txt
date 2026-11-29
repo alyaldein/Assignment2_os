@@ -10,7 +10,7 @@ Q3: used ps aux to find the process id then entered kill to end the process
 Q4:i used kill -STOP to pause the process and kill -CONT to continue it
 
 Q5;i created file.c and file2.c and compiled them together and i changed the
-message in one filethen i ran the program to see the new output
+message in file then i ran the program to see the new output
 
 Q6; i craeted a simple program that prints a message and ldd to see the
 library needed for the program
