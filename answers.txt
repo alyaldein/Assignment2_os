@@ -15,7 +15,7 @@ message in one filethen i ran the program to see the new output
 Q6; i craeted a simple program that prints a message and ldd to see the
 library needed for the program
 
-linker:The linker combines compiled files to create one executable program.
-Loader: The loader loads the program into memory and prepares it to run.
+linker: combines compiled files to create one executable program.
+Loader: loads the program into memory and prepares it to run.
 make file:compile  all 3 programs using 1 command instead of compiling 
 each one
