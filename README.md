@@ -6,16 +6,28 @@ requirments:
 2:make
 
 installation: sudo apt install gcc make 
- usage:type make to compile all the programs to run use ./process_creation
-./output_program
-./simple_program
-files:
+
+
+ USAGE:
+ type "make" to compile all the programs
+ 
+ to run use
+ 1)./process_creation
+2)./output_program
+3)./simple_program
+
+
+FILES:
 process creation
 file
 file2
 simple program
 make file
 answers.txt
+
+AUTHOR:
 done by aly aldein hassan  24100421
-license:
+
+
+LICENCSE:
 MIT
