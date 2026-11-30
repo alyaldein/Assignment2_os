@@ -1,5 +1,7 @@
 this assignment is about lab5 how to do process managment in c
-its about processes linker and the loader
+its about processes linker and the loader and covers creating 
+stopping pausing and resuming processes
+
 
 requirments:
 1:gcc 
